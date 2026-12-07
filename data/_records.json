@@ -6996,7 +6996,14 @@
   },
   "Bodacious Circles": {
     "percentToQualify": 66,
-    "records": [],
+    "records": [
+       {
+          "hz": 240,
+          "link": "https://youtu.be/8S5xOx92wkI",
+          "percent": 100,
+          "user": "shafikdabest"
+        }
+    ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=X7Q4b570-o0",
       "verifier": "Lucidium"
@@ -9702,6 +9709,12 @@
         "link": "https://www.youtube.com/watch?v=5--jZdsSrIs",
         "percent": 100,
         "user": "KrisYa"
+      },
+      {
+        "hz": "240",
+        "link": "https://youtu.be/3VXNCbh3ny0",
+        "percent": 100,
+        "user": "Matthew081510"
       }
     ],
     "verifier": {
@@ -33546,7 +33559,14 @@
     },
     "Bodacious Circles": {
       "percentToQualify": 66,
-      "records": [],
+      "records": [
+         {
+          "hz": 240,
+          "link": "https://youtu.be/8S5xOx92wkI",
+          "percent": 100,
+          "user": "shafikdabest"
+        }
+      ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=X7Q4b570-o0",
         "verifier": "Lucidium"
@@ -36112,7 +36132,13 @@
           "link": "https://www.youtube.com/watch?v=5--jZdsSrIs",
           "percent": 100,
           "user": "KrisYa"
-        }
+        },
+          {
+        "hz": "240",
+        "link": "https://youtu.be/3VXNCbh3ny0",
+        "percent": 100,
+        "user": "Matthew081510"
+      }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=RRt-r1U4Pt4",
@@ -64341,6 +64367,12 @@
           "link": "https://youtu.be/MZasjzgdWVY",
           "percent": 100,
           "user": "Adhafera"
+        },
+         {
+          "hz": 240,
+          "link": "https://youtu.be/0K3sYvkOAbA",
+          "percent": 100,
+          "user": "Matthew081510"
         }
       ],
       "verifier": {
@@ -72894,6 +72926,12 @@
           "link": "https://www.youtube.com/watch?v=r0TydNoO3UU",
           "percent": 100,
           "user": "Philbon"
+        },
+            {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=bYqzbsMCp5g",
+          "percent": 100,
+          "user": "IceCubed88"
         }
       ],
       "verifier": {
@@ -81198,7 +81236,7 @@
     "THE GLITCHTON (Solo)": {
       "records": [
         {
-          "hz": "240",
+          "hz": 240,
           "link": "https://youtu.be/8jfOH2w9Zao",
           "percent": 100,
           "user": "Matthew081510"
@@ -93704,7 +93742,13 @@
         "link": "https://youtu.be/MZasjzgdWVY",
         "percent": 100,
         "user": "Adhafera"
-      }
+      },
+         {
+          "hz": 240,
+          "link": "https://youtu.be/0K3sYvkOAbA",
+          "percent": 100,
+          "user": "Matthew081510"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=b7479IyV6z8",
@@ -102438,7 +102482,13 @@
         "link": "https://www.youtube.com/watch?v=r0TydNoO3UU",
         "percent": 100,
         "user": "Philbon"
-      }
+      },
+        {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=bYqzbsMCp5g",
+          "percent": 100,
+          "user": "IceCubed88"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=N6bnX5zX3-U",
@@ -110882,7 +110932,14 @@
     "percentToQualify": 66
   },
   "THE GLITCHTON (Solo)": {
-    "records": [],
+    "records": [
+        {
+          "hz": 240,
+          "link": "https://youtu.be/8jfOH2w9Zao",
+          "percent": 100,
+          "user": "Matthew081510"
+        }
+    ],
     "verifier": {
       "verifier": "RanOutOfUsers",
       "verification": "https://www.youtube.com/watch?v=5CxIcRSOrTY"
@@ -115227,7 +115284,13 @@
         "link": "https://youtu.be/_EUwYHxxbxs",
         "percent": 100,
         "user": "MCM"
-      }
+      },
+         {
+          "hz": 240,
+          "link": "https://youtu.be/q6M7R6FYrS4",
+          "percent": 100,
+          "user": "Howdy"
+        }
     ],
     "verifier": {
       "verifier": "ToranDoesGaming",
