@@ -6997,12 +6997,12 @@
   "Bodacious Circles": {
     "percentToQualify": 66,
     "records": [
-       {
-          "hz": 240,
-          "link": "https://youtu.be/8S5xOx92wkI",
-          "percent": 100,
-          "user": "shafikdabest"
-        }
+      {
+        "hz": 240,
+        "link": "https://youtu.be/8S5xOx92wkI",
+        "percent": 100,
+        "user": "shafikdabest"
+      }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=X7Q4b570-o0",
@@ -33560,7 +33560,7 @@
     "Bodacious Circles": {
       "percentToQualify": 66,
       "records": [
-         {
+        {
           "hz": 240,
           "link": "https://youtu.be/8S5xOx92wkI",
           "percent": 100,
@@ -36133,12 +36133,12 @@
           "percent": 100,
           "user": "KrisYa"
         },
-          {
-        "hz": "240",
-        "link": "https://youtu.be/3VXNCbh3ny0",
-        "percent": 100,
-        "user": "Matthew081510"
-      }
+        {
+          "hz": "240",
+          "link": "https://youtu.be/3VXNCbh3ny0",
+          "percent": 100,
+          "user": "Matthew081510"
+        }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=RRt-r1U4Pt4",
@@ -64368,7 +64368,7 @@
           "percent": 100,
           "user": "Adhafera"
         },
-         {
+        {
           "hz": 240,
           "link": "https://youtu.be/0K3sYvkOAbA",
           "percent": 100,
@@ -72927,7 +72927,7 @@
           "percent": 100,
           "user": "Philbon"
         },
-            {
+        {
           "hz": 240,
           "link": "https://www.youtube.com/watch?v=bYqzbsMCp5g",
           "percent": 100,
@@ -93743,12 +93743,12 @@
         "percent": 100,
         "user": "Adhafera"
       },
-         {
-          "hz": 240,
-          "link": "https://youtu.be/0K3sYvkOAbA",
-          "percent": 100,
-          "user": "Matthew081510"
-        }
+      {
+        "hz": 240,
+        "link": "https://youtu.be/0K3sYvkOAbA",
+        "percent": 100,
+        "user": "Matthew081510"
+      }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=b7479IyV6z8",
@@ -102483,12 +102483,12 @@
         "percent": 100,
         "user": "Philbon"
       },
-        {
-          "hz": 240,
-          "link": "https://www.youtube.com/watch?v=bYqzbsMCp5g",
-          "percent": 100,
-          "user": "IceCubed88"
-        }
+      {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=bYqzbsMCp5g",
+        "percent": 100,
+        "user": "IceCubed88"
+      }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=N6bnX5zX3-U",
@@ -110933,12 +110933,12 @@
   },
   "THE GLITCHTON (Solo)": {
     "records": [
-        {
-          "hz": 240,
-          "link": "https://youtu.be/8jfOH2w9Zao",
-          "percent": 100,
-          "user": "Matthew081510"
-        }
+      {
+        "hz": 240,
+        "link": "https://youtu.be/8jfOH2w9Zao",
+        "percent": 100,
+        "user": "Matthew081510"
+      }
     ],
     "verifier": {
       "verifier": "RanOutOfUsers",
@@ -115285,12 +115285,12 @@
         "percent": 100,
         "user": "MCM"
       },
-         {
-          "hz": 240,
-          "link": "https://youtu.be/q6M7R6FYrS4",
-          "percent": 100,
-          "user": "Howdy"
-        }
+      {
+        "hz": 240,
+        "link": "https://youtu.be/q6M7R6FYrS4",
+        "percent": 100,
+        "user": "Howdy"
+      }
     ],
     "verifier": {
       "verifier": "ToranDoesGaming",
@@ -116118,6 +116118,150 @@
     "verifier": {
       "verifier": "Meatballmoose",
       "verification": "https://youtu.be/z20r3s_Iu4w"
+    },
+    "percentToQualify": 66
+  },
+  "Dark Slayer": {
+    "records": [],
+    "verifier": {
+      "verifier": "Lomeno",
+      "verification": "https://www.youtube.com/watch?v=F0cfZ5gXUcI"
+    },
+    "percentToQualify": 66
+  },
+  "Powerade": {
+    "records": [],
+    "verifier": {
+      "verifier": "Corrbs",
+      "verification": "https://www.youtube.com/watch?v=PFOp5l1yXX4"
+    },
+    "percentToQualify": 66
+  },
+  "Thix Theven": {
+    "records": [],
+    "verifier": {
+      "verifier": "TheFireInside",
+      "verification": "https://www.youtube.com/watch?v=SJ4kN3Bh4E8"
+    },
+    "percentToQualify": 66
+  },
+  "A.G.I.T.E (Old)": {
+    "records": [],
+    "verifier": {
+      "verifier": "Resurgent",
+      "verification": "https://www.youtube.com/watch?v=j7UZ9aZEXGw"
+    },
+    "percentToQualify": 66
+  },
+  "Phantom Blaze": {
+    "records": [],
+    "verifier": {
+      "verifier": "niroi",
+      "verification": "https://www.youtube.com/watch?v=MqTZ4foXnSo"
+    },
+    "percentToQualify": 66
+  },
+  "TIGERS EYE": {
+    "records": [],
+    "verifier": {
+      "verifier": "mainlevel",
+      "verification": "https://www.youtube.com/watch?v=LAL-Nw6auWc"
+    },
+    "percentToQualify": 66
+  },
+  "Satarus": {
+    "records": [],
+    "verifier": {
+      "verifier": "wadur",
+      "verification": "https://www.youtube.com/watch?v=d2JrEitlmys"
+    },
+    "percentToQualify": 66
+  },
+  "Twice Bath": {
+    "records": [],
+    "verifier": {
+      "verifier": "RAXFI",
+      "verification": "https://www.youtube.com/watch?v=zQvl6tDBGVk"
+    },
+    "percentToQualify": 66
+  },
+  "SOOO SCARY": {
+    "records": [],
+    "verifier": {
+      "verifier": "Neficogede",
+      "verification": "https://youtu.be/EwETfrNFSnY"
+    },
+    "percentToQualify": 66
+  },
+  "N": {
+    "records": [],
+    "verifier": {
+      "verifier": "wadur",
+      "verification": "https://youtu.be/ZikhFc9GKTY?si=HvKlnLCwctdpeVuh"
+    },
+    "percentToQualify": 66
+  },
+  "DEADLY RAUCHKAMMER": {
+    "records": [],
+    "verifier": {
+      "verifier": "Yuki",
+      "verification": "https://www.youtube.com/watch?v=eJaVxNG_-Ic"
+    },
+    "percentToQualify": 66
+  },
+  "Pharmacodynamix": {
+    "records": [],
+    "verifier": {
+      "verifier": "CrunchyCroissant",
+      "verification": "https://www.youtube.com/watch?v=mYsKp-45Tho"
+    },
+    "percentToQualify": 66
+  },
+  "R o s e": {
+    "records": [],
+    "verifier": {
+      "verifier": "DonPolo89GD",
+      "verification": "https://www.youtube.com/watch?v=Nav9mNOSNrU"
+    },
+    "percentToQualify": 66
+  },
+  "Hyper Ascend": {
+    "records": [],
+    "verifier": {
+      "verifier": "Vergit",
+      "verification": "https://www.youtube.com/watch?v=8S2QOJF-fdU"
+    },
+    "percentToQualify": 66
+  },
+  "dance (2P)": {
+    "records": [],
+    "verifier": {
+      "verifier": "Smiffy777",
+      "verification": "https://www.youtube.com/watch?v=VkEFCyrPOP4"
+    },
+    "percentToQualify": 66
+  },
+  "PIXELATED KISSES": {
+    "records": [],
+    "verifier": {
+      "verifier": "jurtling",
+      "verification": "https://www.youtube.com/watch?v=PHJzaE-kLUc"
+    },
+    "percentToQualify": 66
+  },
+  "ACT OF REVENGE": {
+    "records": [],
+    "verifier": {
+      "verifier": "Angel5775",
+      "verification": "https://www.youtube.com/watch?v=ycbq3cW_JcY"
+    },
+    "percentToQualify": 66
+  },
+  "Mind Machine": {
+    "records": [],
+    "verifier": {
+      "verifier": "Aimbotter",
+      "verification": "https://www.youtube.com/watch?v=9eMWgR2JuTw"
     },
     "percentToQualify": 66
   }
