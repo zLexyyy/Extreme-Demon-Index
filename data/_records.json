@@ -116568,5 +116568,45 @@
       "verification": "https://www.youtube.com/watch?v=69QReH9Xsds"
     },
     "percentToQualify": 66
+  },
+  "Tsuyosaareta": {
+    "records": [],
+    "verifier": {
+      "verifier": "Oblivionus",
+      "verification": "https://www.youtube.com/watch?v=W2uXahHoU_k"
+    },
+    "percentToQualify": 66
+  },
+  "Shitty Exosphere": {
+    "records": [],
+    "verifier": {
+      "verifier": "Kosei",
+      "verification": "https://www.youtube.com/watch?v=Kt6lmuLyAuM"
+    },
+    "percentToQualify": 66
+  },
+  "Lenny Bean": {
+    "records": [],
+    "verifier": {
+      "verifier": "Z Bos Gaming",
+      "verification": "https://www.youtube.com/watch?v=3syCC8Mchb8"
+    },
+    "percentToQualify": 66
+  },
+  "SUPERDANTEMEWORLD": {
+    "records": [],
+    "verifier": {
+      "verifier": "Hyphee",
+      "verification": "https://www.youtube.com/watch?v=dzgNbjWb3fw"
+    },
+    "percentToQualify": 66
+  },
+  "haha": {
+    "records": [],
+    "verifier": {
+      "verifier": "wonduu",
+      "verification": "https://www.youtube.com/watch?v=ymg2kwh8oCQ"
+    },
+    "percentToQualify": 66
   }
 }
