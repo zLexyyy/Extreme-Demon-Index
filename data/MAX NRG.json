@@ -1,12 +1,11 @@
 {
     "id": 0,
-    "name": "MAX NRG",
-    "author": "SaturMan 66%, 40-100%",
+    "name": "SaturMan",
+    "author": "MAX NRG",
     "creators": ["SaturMan, 4ll, netraena, mrphnn, trolololay, DragonFlameGD, Netro Fob, Quminy, mag8, ToxiK, MentosTee, Etzeran, iLogistics"],
     "verifier": "SaturMan",
-    "verification": "https://youtu.be/WW3J0kjuxc8",
-    "showcase": "https://www.youtube.com/watch?v=lDQyS9rEsV0",
-    "status": "Closed Verification",
+    "verification": "",
+    "showcase": "",
     "percentToQualify": 66,
     "password": "Free Copy",
     "records": [
