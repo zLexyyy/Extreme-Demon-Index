@@ -12768,7 +12768,7 @@
       "verifier": "rampage"
     }
   },
-  "Demons": {
+  "Demons (Bemq)": {
     "percentToQualify": 68,
     "records": [],
     "verifier": {
@@ -39029,7 +39029,7 @@
         "verifier": "rampage"
       }
     },
-    "Demons": {
+    "Demons (Bemq)": {
       "percentToQualify": 68,
       "records": [],
       "verifier": {
@@ -55196,7 +55196,7 @@
         "verifier": "MrSpaghetti"
       }
     },
-    "Pentakill": {
+    "-Pentakill": {
       "percentToQualify": 66,
       "records": [
         {
@@ -81248,7 +81248,7 @@
       },
       "percentToQualify": 66
     },
-    "Danger ": {
+    "Danger (ElFlox)": {
       "records": [],
       "verifier": {
         "verifier": "Freikz",
@@ -84333,7 +84333,7 @@
       "verifier": "MrSpaghetti"
     }
   },
-  "Pentakill": {
+  "-Pentakill": {
     "percentToQualify": 66,
     "records": [
       {
@@ -110946,7 +110946,7 @@
     },
     "percentToQualify": 66
   },
-  "Danger ": {
+  "Danger (ElFlox)": {
     "records": [],
     "verifier": {
       "verifier": "Freikz",
