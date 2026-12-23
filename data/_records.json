@@ -8340,6 +8340,12 @@
         "link": "https://youtu.be/-56P2RrlyzU?si=yu-vq81kFefwJVF1",
         "percent": 100,
         "user": "chaseqwe"
+      },
+      {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=1h8EefJrpEc",
+        "percent": 100,
+        "user": "MythicalWrath"
       }
     ],
     "verifier": {
@@ -17059,6 +17065,12 @@
         "link": "https://www.youtube.com/watch?v=RB_XGyDOse4",
         "percent": 100,
         "user": "kas ia"
+      },
+      {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=Bz_9xL43Qus",
+        "percent": 100,
+        "user": "kas ia"
       }
     ],
     "verifier": {
@@ -22757,6 +22769,12 @@
         "link": "https://www.youtube.com/watch?v=jwABjRD75-4",
         "percent": 100,
         "user": "Egmin"
+      },
+      {
+        "hz": "144",
+        "link": "https://www.youtube.com/watch?v=juMZzDc3EEQ",
+        "percent": 100,
+        "user": "MeatballMoose"
       }
     ],
     "verifier": {
@@ -37526,7 +37544,13 @@
         "link": "https://www.youtube.com/watch?v=kwvzEFsUT2Y",
         "percent": 100,
         "user": "Puremidnight"
-      }
+        },
+        {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=XE6ULpxmxZE",
+        "percent": 100,
+        "user": "MythicalWrath"
+        }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=-q0iBUZti9s",
@@ -56424,11 +56448,17 @@
           "percent": 100,
           "user": "KrisYa"
         },
-         {
+        {
           "hz": 240,
           "link": "https://youtu.be/0N1jsuHZ_hU?si=WSqViDEvGotCo8mB",
           "percent": 100,
           "user": "Chaseqwe"
+        },
+        {
+          "hz": 144,
+          "link": "https://www.youtube.com/watch?v=JTTDrP16-kA",
+          "percent": 100,
+          "user": "MeatballMoose"
         }
       ],
       "verifier": {
@@ -65145,6 +65175,12 @@
           "link": "https://www.youtube.com/watch?v=LQVJPJXOUL0",
           "percent": 100,
           "user": "Mayoo"
+        },
+        {
+          "hz": "240",
+          "link": "https://www.youtube.com/watch?v=LJDYRYqJTyI",
+          "percent": 100,
+          "user": "MythicalWrath"
         }
       ],
       "verifier": {
@@ -67516,11 +67552,17 @@
           "percent": 100,
           "user": "Adhafera"
         },
-         {
+        {
           "hz": 240,
           "link": "https://www.youtube.com/watch?v=WnCRx7pa_Ik",
           "percent": 100,
           "user": "Froose"
+        },
+        {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=u35Ji8MEv9E",
+          "percent": 100,
+          "user": "MythicalWrath"
         }
       ],
       "verifier": {
@@ -78779,6 +78821,12 @@
           "link": "https://www.youtube.com/watch?v=49osx85IITk&t=9s",
           "percent": 100,
           "user": "ddlghl"
+        },
+        {
+          "hz": 144,
+          "link": "https://www.youtube.com/watch?v=yG4H7W_TkN8",
+          "percent": 100,
+          "user": "MeatballMoose"
         }
       ],
       "verifier": {
@@ -108150,6 +108198,12 @@
         "link": "https://youtu.be/5MiSERYbOTI?si=OVd4Biw7rdvcwca6",
         "percent": 100,
         "user": "chaseqwe"
+      },
+      {
+        "hz": 144,
+        "link": "https://www.youtube.com/watch?v=enUuIiGTjyM",
+        "percent": 100,
+        "user": "MeatballMoose"
       }
     ],
     "verifier": {
@@ -114543,7 +114597,14 @@
     "percentToQualify": 66
   },
   "Shitty Society (doodledolphin1)": {
-    "records": [],
+    "records": [
+      {
+        "hz": 144,
+        "link": "https://www.youtube.com/watch?v=dIS1l3nFVJ0",
+        "percent": 100,
+        "user": "MeatballMoose"
+      }
+    ],
     "verifier": {
       "verifier": "doodledolphin1",
       "verification": "https://youtu.be/YvTCxEUeKn0?si=p-FgF8iSLtklITJB"
@@ -117091,7 +117152,14 @@
     "percentToQualify": 66
   },
   "Old Castle Ruins": {
-    "records": [],
+    "records": [
+        {
+          "hz": 144,
+          "link": "https://youtu.be/lw9E8SYD2Uw",
+          "percent": 100,
+          "user": "MeatballMoose"
+        }
+    ],
     "verifier": {
       "verifier": "roszek",
       "verification": "https://www.youtube.com/watch?v=SlH60rTXRVM"
