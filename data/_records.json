@@ -1719,6 +1719,12 @@
         "link": "https://www.youtube.com/watch?v=RVvzTncBno0",
         "percent": 100,
         "user": "Mayoo"
+      },
+       {
+        "hz": 60,
+        "link": "https://youtu.be/MJmPNuirDIc?si=AYIdO0PFEYhnKV2l",
+        "percent": 100,
+        "user": "anir"
       }
     ],
     "verifier": {
@@ -8334,6 +8340,12 @@
         "link": "https://youtu.be/-56P2RrlyzU?si=yu-vq81kFefwJVF1",
         "percent": 100,
         "user": "chaseqwe"
+      },
+      {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=1h8EefJrpEc",
+        "percent": 100,
+        "user": "MythicalWrath"
       }
     ],
     "verifier": {
@@ -17053,6 +17065,12 @@
         "link": "https://www.youtube.com/watch?v=RB_XGyDOse4",
         "percent": 100,
         "user": "kas ia"
+      },
+      {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=Bz_9xL43Qus",
+        "percent": 100,
+        "user": "kas ia"
       }
     ],
     "verifier": {
@@ -22751,6 +22769,12 @@
         "link": "https://www.youtube.com/watch?v=jwABjRD75-4",
         "percent": 100,
         "user": "Egmin"
+      },
+      {
+        "hz": "144",
+        "link": "https://www.youtube.com/watch?v=juMZzDc3EEQ",
+        "percent": 100,
+        "user": "MeatballMoose"
       }
     ],
     "verifier": {
@@ -23507,6 +23531,12 @@
         "link": "https://www.youtube.com/watch?v=XlTT7Nkp3HU",
         "percent": 100,
         "user": "KrisYa"
+      },
+       {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=q2-Si4mj-nY",
+        "percent": 100,
+        "user": "kyuux17"
       }
     ],
     "verifier": {
@@ -37514,7 +37544,13 @@
         "link": "https://www.youtube.com/watch?v=kwvzEFsUT2Y",
         "percent": 100,
         "user": "Puremidnight"
-      }
+        },
+        {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=XE6ULpxmxZE",
+        "percent": 100,
+        "user": "MythicalWrath"
+        }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=-q0iBUZti9s",
@@ -49518,7 +49554,13 @@
           "link": "https://www.youtube.com/watch?v=XlTT7Nkp3HU",
           "percent": 100,
           "user": "KrisYa"
-        }
+        },
+          {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=q2-Si4mj-nY",
+        "percent": 100,
+        "user": "kyuux17"
+      }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=VkCtDzApuik",
@@ -55240,6 +55282,12 @@
           "link": "https://www.youtube.com/watch?v=nVHPACuWsWw",
           "percent": 100,
           "user": "kas ia"
+        },
+         {
+          "hz": 240,
+          "link": "https://youtu.be/0Yd3TLMgS5I",
+          "percent": 100,
+          "user": "Chaseqwe"
         }
       ],
       "verifier": {
@@ -56082,7 +56130,13 @@
           "link": "https://www.youtube.com/watch?v=Zg_koAMf4oA",
           "percent": 100,
           "user": "liono"
-        }
+        },
+        {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=mUk0S7T70gk",
+        "percent": 100,
+        "user": "kyuux17"
+      }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=rw3afgiDQjw",
@@ -56393,6 +56447,18 @@
           "link": "https://www.youtube.com/watch?v=r1GcXnGiQOs",
           "percent": 100,
           "user": "KrisYa"
+        },
+        {
+          "hz": 240,
+          "link": "https://youtu.be/0N1jsuHZ_hU?si=WSqViDEvGotCo8mB",
+          "percent": 100,
+          "user": "Chaseqwe"
+        },
+        {
+          "hz": 144,
+          "link": "https://www.youtube.com/watch?v=JTTDrP16-kA",
+          "percent": 100,
+          "user": "MeatballMoose"
         }
       ],
       "verifier": {
@@ -59690,7 +59756,13 @@
           "link": "https://youtu.be/Z7Os6BUlHZQ",
           "percent": 100,
           "user": "Matthew081510"
-        }
+        },
+          {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=5EQ1RZqR0_A",
+        "percent": 100,
+        "user": "kyuux17"
+      }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=svyOjwLCErg",
@@ -62648,6 +62720,12 @@
         "link": "https://youtu.be/QWMlX3Bty8w?si=sYqjgC_PM5hlNkkr",
         "percent": 100,
         "user": "anir"
+      },
+       {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=v67kqnrq7L8",
+        "percent": 100,
+        "user": "shafikdabest"
       }
       ],
       "verifier": {
@@ -63117,6 +63195,12 @@
           "link": "https://youtu.be/1KMt8GfC714?si=3iTObfld14geXN8C",
           "percent": 100,
           "user": "Sharkified"
+        },
+          {
+          "hz": 240,
+          "link": "https://youtu.be/HK785n8gzLo?si=LRKNUOO00Skkfu3d",
+          "percent": 100,
+          "user": "Chaseqwe"
         }
       ],
       "verifier": {
@@ -65091,6 +65175,12 @@
           "link": "https://www.youtube.com/watch?v=LQVJPJXOUL0",
           "percent": 100,
           "user": "Mayoo"
+        },
+        {
+          "hz": "240",
+          "link": "https://www.youtube.com/watch?v=LJDYRYqJTyI",
+          "percent": 100,
+          "user": "MythicalWrath"
         }
       ],
       "verifier": {
@@ -67461,6 +67551,18 @@
           "link": "https://www.youtube.com/watch?v=EBQm_88RbKY",
           "percent": 100,
           "user": "Adhafera"
+        },
+        {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=WnCRx7pa_Ik",
+          "percent": 100,
+          "user": "Froose"
+        },
+        {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=u35Ji8MEv9E",
+          "percent": 100,
+          "user": "MythicalWrath"
         }
       ],
       "verifier": {
@@ -70450,6 +70552,12 @@
           "link": "https://www.youtube.com/watch?v=E6_iq-9CHgI",
           "percent": 100,
           "user": "nettniko"
+        },
+        {
+          "hz": 240,
+          "link": "https://youtu.be/0b2wbc3PDOs?si=Qd8tSvb--fSW-4mm",
+          "percent": 100,
+          "user": "Chaseqwe"
         }
       ],
       "verifier": {
@@ -75673,7 +75781,13 @@
           "link": "https://youtu.be/9ep9IHr-aaU?si=7A8EAR0RKwccKKRM",
           "percent": 100,
           "user": "chaseqwe"
-        }
+        },
+          {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=gBknxjiZYzw",
+        "percent": 100,
+        "user": "kyuux17"
+      }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=ZCAD86pTv-4",
@@ -76203,7 +76317,13 @@
         "link": "https://youtu.be/7OtYGtFw18c",
         "percent": 100,
         "user": "Puremidnight"
-      }
+      },
+       {
+          "hz": 240,
+          "link": "https://youtu.be/_shczp6jJDs",
+          "percent": 100,
+          "user": "shafikdabest"
+        }
       ],
       "verifier": {
         "verification": "https://www.youtube.com/watch?v=jcYcKNb4opE",
@@ -76950,7 +77070,13 @@
           "link": "https://youtu.be/8XkkW_ovkjs",
           "percent": 100,
           "user": "Chaseqwe"
-        }
+        },
+          {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=ehGtAreMG5E",
+        "percent": 100,
+        "user": "kyuux17"
+      }
       ],
       "verifier": {
         "verifier": "BapuaHT",
@@ -78695,6 +78821,12 @@
           "link": "https://www.youtube.com/watch?v=49osx85IITk&t=9s",
           "percent": 100,
           "user": "ddlghl"
+        },
+        {
+          "hz": 144,
+          "link": "https://www.youtube.com/watch?v=yG4H7W_TkN8",
+          "percent": 100,
+          "user": "MeatballMoose"
         }
       ],
       "verifier": {
@@ -81356,6 +81488,12 @@
           "link": "https://youtu.be/l5pO2y4YRcM",
           "percent": 100,
           "user": "macaca"
+        },
+        {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=jix5mmqOEiI",
+          "percent": 100,
+          "user": "Froose"
         }
       ],
       "verifier": {
@@ -81938,7 +82076,14 @@
       "percentToQualify": 66
     },
     "Jumples (Solo)": {
-      "records": [],
+      "records": [
+         {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=Hx1Wefv-VWk",
+          "percent": 100,
+          "user": "vera"
+        }
+      ],
       "verifier": {
         "verifier": "someseal255",
         "verification": "https://www.youtube.com/watch?v=2eD3PzFaj9M"
@@ -82797,6 +82942,12 @@
         "link": "https://youtu.be/HSVkeORjfG0",
         "percent": 100,
         "user": "Matthew081510"
+      },
+       {
+        "hz": "240",
+        "link": "https://youtu.be/LkYWMvsubWE",
+        "percent": 100,
+        "user": "kyuux17"
       }
       ],
       "verifier": {
@@ -84427,7 +84578,13 @@
         "link": "https://www.youtube.com/watch?v=nVHPACuWsWw",
         "percent": 100,
         "user": "kas ia"
-      }
+      },
+      {
+          "hz": 240,
+          "link": "https://youtu.be/0Yd3TLMgS5I",
+          "percent": 100,
+          "user": "Chaseqwe"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=AJvPrk_PeF8",
@@ -85318,6 +85475,12 @@
         "link": "https://www.youtube.com/watch?v=8XAX9woO8gk",
         "percent": 100,
         "user": "Mayoo"
+      },
+         {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=mUk0S7T70gk",
+        "percent": 100,
+        "user": "kyuux17"
       }
     ],
     "verifier": {
@@ -85653,7 +85816,13 @@
         "link": "https://www.youtube.com/watch?v=r1GcXnGiQOs",
         "percent": 100,
         "user": "KrisYa"
-      }
+      },
+        {
+          "hz": 240,
+          "link": "https://youtu.be/0N1jsuHZ_hU?si=WSqViDEvGotCo8mB",
+          "percent": 100,
+          "user": "Chaseqwe"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=yHtq-kONTY8",
@@ -89014,6 +89183,12 @@
         "link": "https://youtu.be/Z7Os6BUlHZQ",
         "percent": 100,
         "user": "Matthew081510"
+      },
+         {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=5EQ1RZqR0_A",
+        "percent": 100,
+        "user": "kyuux17"
       }
     ],
     "verifier": {
@@ -92050,6 +92225,12 @@
         "link": "https://youtu.be/QWMlX3Bty8w?si=sYqjgC_PM5hlNkkr",
         "percent": 100,
         "user": "anir"
+      },
+      {
+        "hz": 240,
+        "link": "https://www.youtube.com/watch?v=v67kqnrq7L8",
+        "percent": 100,
+        "user": "shafikdabest"
       }
     ],
     "verifier": {
@@ -92525,7 +92706,13 @@
         "link": "https://youtu.be/1KMt8GfC714?si=3iTObfld14geXN8C",
         "percent": 100,
         "user": "Sharkified"
-      }
+      },
+       {
+          "hz": 240,
+          "link": "https://youtu.be/HK785n8gzLo?si=LRKNUOO00Skkfu3d",
+          "percent": 100,
+          "user": "Chaseqwe"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=kpcF1-QAHQc",
@@ -96965,7 +97152,13 @@
         "link": "https://www.youtube.com/watch?v=yS70r6Vdf-0",
         "percent": 100,
         "user": "kyuux17"
-      }
+      },
+          {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=WnCRx7pa_Ik",
+          "percent": 100,
+          "user": "Froose"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=djPTTc2vTd4",
@@ -100002,7 +100195,13 @@
         "link": "https://www.youtube.com/watch?v=E6_iq-9CHgI",
         "percent": 100,
         "user": "nettniko"
-      }
+      },
+       {
+          "hz": 240,
+          "link": "https://youtu.be/0b2wbc3PDOs?si=Qd8tSvb--fSW-4mm",
+          "percent": 100,
+          "user": "Chaseqwe"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=pQ2PsY1BymE",
@@ -105350,6 +105549,12 @@
         "link": "https://youtu.be/9ep9IHr-aaU?si=7A8EAR0RKwccKKRM",
         "percent": 100,
         "user": "chaseqwe"
+      },
+       {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=gBknxjiZYzw",
+        "percent": 100,
+        "user": "kyuux17"
       }
     ],
     "verifier": {
@@ -105905,7 +106110,13 @@
         "link": "https://youtu.be/7OtYGtFw18c",
         "percent": 100,
         "user": "Puremidnight"
-      }
+      },
+      {
+          "hz": 240,
+          "link": "https://youtu.be/_shczp6jJDs",
+          "percent": 100,
+          "user": "shafikdabest"
+        }
     ],
     "verifier": {
       "verification": "https://www.youtube.com/watch?v=jcYcKNb4opE",
@@ -106652,6 +106863,12 @@
         "link": "https://youtu.be/8XkkW_ovkjs",
         "percent": 100,
         "user": "Chaseqwe"
+      },
+       {
+        "hz": "240",
+        "link": "https://www.youtube.com/watch?v=ehGtAreMG5E",
+        "percent": 100,
+        "user": "kyuux17"
       }
     ],
     "verifier": {
@@ -107981,6 +108198,12 @@
         "link": "https://youtu.be/5MiSERYbOTI?si=OVd4Biw7rdvcwca6",
         "percent": 100,
         "user": "chaseqwe"
+      },
+      {
+        "hz": 144,
+        "link": "https://www.youtube.com/watch?v=enUuIiGTjyM",
+        "percent": 100,
+        "user": "MeatballMoose"
       }
     ],
     "verifier": {
@@ -111122,7 +111345,13 @@
         "link": "https://www.youtube.com/watch?v=rr9vr5kP-rQ",
         "percent": 100,
         "user": "Mayoo"
-      }
+      },
+         {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=jix5mmqOEiI",
+          "percent": 100,
+          "user": "Froose"
+        }
     ],
     "verifier": {
       "verifier": "Nova",
@@ -111704,7 +111933,14 @@
     "percentToQualify": 66
   },
   "Jumples (Solo)": {
-    "records": [],
+    "records": [
+        {
+          "hz": 240,
+          "link": "https://www.youtube.com/watch?v=Hx1Wefv-VWk",
+          "percent": 100,
+          "user": "vera"
+        }
+    ],
     "verifier": {
       "verifier": "someseal255",
       "verification": "https://www.youtube.com/watch?v=2eD3PzFaj9M"
@@ -112587,6 +112823,12 @@
         "link": "https://youtu.be/HSVkeORjfG0",
         "percent": 100,
         "user": "Matthew081510"
+      },
+        {
+        "hz": "240",
+        "link": "https://youtu.be/LkYWMvsubWE",
+        "percent": 100,
+        "user": "kyuux17"
       }
     ],
     "verifier": {
@@ -114355,7 +114597,14 @@
     "percentToQualify": 66
   },
   "Shitty Society (doodledolphin1)": {
-    "records": [],
+    "records": [
+      {
+        "hz": 144,
+        "link": "https://www.youtube.com/watch?v=dIS1l3nFVJ0",
+        "percent": 100,
+        "user": "MeatballMoose"
+      }
+    ],
     "verifier": {
       "verifier": "doodledolphin1",
       "verification": "https://youtu.be/YvTCxEUeKn0?si=p-FgF8iSLtklITJB"
@@ -115977,7 +116226,14 @@
     "percentToQualify": 66
   },
   "Dragonlocked": {
-    "records": [],
+    "records": [
+      {
+          "hz": 240,
+          "link": "https://youtu.be/LXzTnvPFioY?si=ZA8UTSAakp0H2wrZ",
+          "percent": 100,
+          "user": "Chaseqwe"
+        }
+    ],
     "verifier": {
       "verifier": "MintyNoodle",
       "verification": "https://www.youtube.com/watch?v=lSyf-c-7Uyo"
@@ -116537,7 +116793,14 @@
     "percentToQualify": 66
   },
   "Nine Circles ": {
-    "records": [],
+    "records": [
+       {
+          "hz": 240,
+          "link": "https://youtu.be/Qizo8WwMvro?si=AYBlJ75m4Fw-jopQ",
+          "percent": 100,
+          "user": "Chaseqwe"
+        }
+    ],
     "verifier": {
       "verifier": "Texic",
       "verification": "https://www.youtube.com/watch?v=3GHqLGMlnRY"
@@ -116889,7 +117152,14 @@
     "percentToQualify": 66
   },
   "Old Castle Ruins": {
-    "records": [],
+    "records": [
+        {
+          "hz": 144,
+          "link": "https://youtu.be/lw9E8SYD2Uw",
+          "percent": 100,
+          "user": "MeatballMoose"
+        }
+    ],
     "verifier": {
       "verifier": "roszek",
       "verification": "https://www.youtube.com/watch?v=SlH60rTXRVM"
